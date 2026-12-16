@@ -1,4 +1,4 @@
-<img src="assets/banner.png" width="100%" alt="Hi! I'm John Russo. Building with parallel agents & bots">
+<img src="assets/banner.png" width="100%" alt="Hi! I'm John Russo. Russodev">
 
 **AI orchestrator and product engineer, creator @russodev.** I build [ROTA](https://rotasaas.com) with parallel agents and bots, working multi-session and multiplayer, also in agent factories. I also do video and motion design. Based in Brazil.
 
