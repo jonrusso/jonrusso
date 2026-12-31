@@ -1,6 +1,6 @@
 <img src="assets/banner.png" width="100%" alt="Hi! I'm John Russo. Russodev">
 
-**AI orchestrator and product engineer, creator @russodev.** I build [ROTA](https://rotasaas.com) with parallel agents and bots, working multi-session and multiplayer, also in agent factories. I also do video and motion design. Based in Brazil.
+**FDE and product engineer, creator @russodev.** I build [ROTA](https://rotasaas.com) with parallel agents and bots, working multi-session and multiplayer, also in agent factories. I also do video and motion design. Based in Brazil.
 
 <a href="https://git-wrapped.com/2026/jonrusso"><img src="https://git-wrapped.com/api/github/wrapped-card?username=jonrusso&theme=0" width="100%" alt="@jonrusso's GitHub Wrapped 2026"></a>
 
